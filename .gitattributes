@@ -1,2 +1,4 @@
 *.sh text eol=lf
 *.kt text
+*.md text
+*.jar binary
