@@ -23,7 +23,12 @@ class JdbcDatabase(private val url: String = "jdbc:h2:file:./output/wump") :
                 ps.setString(1, login)
                 ps.executeQuery().use { rs ->
                     if (!rs.next()) null
-                    else User(rs.getString("login"), rs.getString("hash"), rs.getString("salt"))
+                    else User(
+                        id = null,
+                        login = rs.getString("login"),
+                        hash = rs.getString("hash"),
+                        salt = rs.getString("salt")
+                    )
                 }
             }
         }
