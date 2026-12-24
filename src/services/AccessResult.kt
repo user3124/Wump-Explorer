@@ -11,4 +11,6 @@ enum class AccessResult {
     RESOURCE_NOT_FOUND,
     ACCESS_DENIED,
     VOLUME_EXCEEDED
+    DB_CONNECTION_ERROR,
+    SQL_ERROR
 }

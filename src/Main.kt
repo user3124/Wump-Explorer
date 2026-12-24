@@ -3,7 +3,7 @@ import infrastructure.cli.CliManager
 import infrastructure.cli.HelpPrinter
 import infrastructure.cli.InputParser
 import infrastructure.cli.ParseResult
-import infrastructure.database.InMemoryDatabase
+import infrastructure.database.JdbcDatabase
 import services.AccessControlService
 import services.AccessResult
 import services.AuthenticationService
@@ -29,16 +29,21 @@ private fun runApplication(args: Array<String>): Int {
         is ParseResult.InvalidVolume -> 7 // Ошибка формата объема
         is ParseResult.Success -> {
             val options = parsed.options
-            val result = createAccessControl().check(
-                options.login, options.password, options.action, options.resource, options.volume
-            )
-            toExitCode(result)
+            try {
+                val result = createAccessControl().check(
+                    options.login, options.password, options.action, options.resource, options.volume
+                )
+                toExitCode(result)
+            } catch (e: java.sql.SQLException) {
+                if (e.sqlState?.startsWith("08") == true ||
+                    e.message?.contains("Connection", ignoreCase = true) == true) 9 else 10
+            }
         }
     }
 }
 
 private fun createAccessControl(): AccessControlService {
-    val database = InMemoryDatabase()
+    val database = JdbcDatabase()
     val authentication = AuthenticationService(database, SecurityService())
     val authorization = AuthorizationService(
         database,
@@ -62,4 +67,6 @@ private fun toExitCode(result: AccessResult): Int = when (result) {
     AccessResult.RESOURCE_NOT_FOUND -> 6
     AccessResult.INVALID_RESOURCE_FORMAT -> 7
     AccessResult.VOLUME_EXCEEDED -> 8
+    AccessResult.DB_CONNECTION_ERROR -> 9
+    AccessResult.SQL_ERROR -> 10
 }
