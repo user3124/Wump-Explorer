@@ -1,3 +1,6 @@
 #!/bin/bash
+set -e
+
 mkdir -p ../output
-kotlinc ../src/*.kt -cp ../lib/kotlinx-cli-jvm-0.3.6.jar -include-runtime -d ../output/app.jar
+mvn -f ../pom.xml clean package -DskipTests
+cp ../target/wump-explorer-1.0.0.jar ../output/app.jar

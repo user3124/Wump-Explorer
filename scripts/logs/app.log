@@ -1,0 +1,5 @@
+2026-12-24 09:46:31 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 9384 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer\scripts)
+2026-12-24 09:46:31 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 09:46:31 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 0.649 seconds (process running for 1.037)
+2026-12-24 09:46:31 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 09:46:31 INFO  services.AuthenticationService - Authenticating user: alice
