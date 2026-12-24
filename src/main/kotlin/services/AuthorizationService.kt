@@ -1,22 +1,23 @@
 package services
 
 import domain.models.Action
+import org.slf4j.LoggerFactory
+import org.springframework.stereotype.Service
 import services.interfaces.PermissionRepository
 import services.interfaces.ResourceRepository
 import services.rules.ActionRule
-import org.springframework.stereotype.Service
 
-// Авторизация: "что тебе можно?". Здесь живут правила доступа:
-// формат и существование ресурса, наследование прав по дереву A.B.C, лимит объёма.
 @Service
 class AuthorizationService(
     private val resources: ResourceRepository,
     private val permissions: PermissionRepository,
     private val actionRules: List<ActionRule>
 ) {
+    private val logger = LoggerFactory.getLogger(AuthorizationService::class.java)
     private val nameRegex = Regex("^[a-zA-Z0-9_]{1,20}$")
 
     fun authorize(login: String, actionName: String, resourcePath: String, volume: Int): AccessResult {
+        logger.info("Authorizing user $login for action $actionName on $resourcePath")
         val rule = findRule(actionName) ?: return AccessResult.UNKNOWN_ACTION
 
         if (!isValidPath(resourcePath)) {
@@ -44,7 +45,6 @@ class AuthorizationService(
         return path.split(".").all { nameRegex.matches(it) }
     }
 
-    // Право на A.B даёт доступ и к A.B.C: идём вверх по дереву, пока не найдём право.
     private fun hasPermission(login: String, action: Action, resourcePath: String): Boolean {
         var currentPath: String? = resourcePath
         while (currentPath != null) {
