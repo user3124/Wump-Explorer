@@ -1,6 +1,6 @@
-# Лабораторная работа №7
+# Лабораторная работа №8
 
-В данной работе проект переведен на Spring Boot (DI-контейнер) и Maven, добавлено логирование в файл.
+В данной работе слой данных переведён на JPA/Hibernate, схема БД управляется миграциями Flyway.
 
 ## Авторы
 
@@ -11,10 +11,6 @@
 
 Все команды выполняются из корня проекта через терминал (Git Bash или WSL).
 
-**Инициализация базы данных:**
-   ```bash
-   cd scripts && bash init-db.sh && cd ..
-   ```
 **Сборка проекта:**
    ```bash
    mvn clean package -DskipTests
@@ -26,15 +22,19 @@
    ```
 **Запуск модульных тестов:**
    ```bash
-   mvn test
+   cd scripts && bash unit_test.sh
+   ```
+**Запуск интеграционных тестов:**
+   ```bash
+   cd scripts && bash test.sh
    ```
 **Логи:**
    ```bash
    cat logs/app.log
    ```
 
-## Скриншоты
+## База данных
 
-**Логи приложения:**
-
-<img width="1026" height="524" alt="дщпш" src="https://github.com/user-attachments/assets/ec6df850-6a18-4a3b-99f4-678bf78c7ccb" />
+- СУБД: H2 (файловая, `output/wump.mv.db`).
+- Схема и данные создаются автоматически миграциями Flyway: `src/main/resources/db/migration/V1__init.sql`, `V2__add_relations.sql`, `V3__insert_data.sql`.
+- Для сброса БД удалите `output/wump.mv.db` и запустите приложение заново.
