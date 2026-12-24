@@ -1,19 +1,12 @@
 package com.wump
 
-import domain.models.Action
-import infrastructure.cli.CliManager
 import infrastructure.cli.HelpPrinter
 import infrastructure.cli.InputParser
 import infrastructure.cli.ParseResult
-import infrastructure.database.JdbcDatabase
 import org.springframework.boot.CommandLineRunner
 import org.springframework.stereotype.Component
 import services.AccessControlService
 import services.AccessResult
-import services.AuthenticationService
-import services.AuthorizationService
-import services.SecurityService
-import services.rules.ResourceLimitRule
 import kotlin.system.exitProcess
 
 @Component
