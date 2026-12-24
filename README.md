@@ -31,3 +31,5 @@
    ```bash
    ./run.sh -l aboba -p 1234 -a read -r A.B.C -v 10
    ```
+<img width="710" height="295" alt="{DAF0FB63-11DB-4E30-AA0D-B67B9FB6FA5F}" src="https://github.com/user-attachments/assets/1dfca0b9-a6ca-4966-9926-17b007899ff0" />
+<img width="853" height="260" alt="{D4C20251-38F4-4768-B408-4DB3D5FFA4FB}" src="https://github.com/user-attachments/assets/39377262-daf6-4fad-b8fc-57a1bc469b34" />
