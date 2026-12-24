@@ -5,6 +5,7 @@ import jakarta.persistence.Entity
 import jakarta.persistence.GeneratedValue
 import jakarta.persistence.GenerationType
 import jakarta.persistence.Id
+import jakarta.persistence.OneToMany
 import jakarta.persistence.Table
 
 @Entity
@@ -21,7 +22,10 @@ class User(
     var hash: String,
 
     @Column(nullable = false, length = 64)
-    var salt: String
+    var salt: String,
+
+    @OneToMany(mappedBy = "user")
+    var permissions: MutableList<Permission> = mutableListOf()
 ) {
     constructor() : this(null, "", "", "")
 }

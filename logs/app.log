@@ -829,3 +829,970 @@ Action:
 
 Consider defining a bean of type 'infrastructure.database.UserJpaRepository' in your configuration.
 
+2026-12-24 10:51:34 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 12180 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:34 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:34 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:34 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:35 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:35 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:35 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:35 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:35 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:35 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.013s)
+2026-12-24 10:51:35 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:35 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:35 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:35 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:35 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:51:35 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:51:35 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:51:36 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:51:36 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:36 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.82 seconds (process running for 3.248)
+2026-12-24 10:51:36 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:51:36 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 10:51:36 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:51:36 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B
+2026-12-24 10:51:36 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:51:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:51:37 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 12032 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:37 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:37 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:37 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:38 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:38 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:38 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:38 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:38 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:38 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 10:51:38 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:38 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:38 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:38 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:38 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:51:39 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:51:39 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:51:39 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:51:39 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:40 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.763 seconds (process running for 3.184)
+2026-12-24 10:51:40 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:40 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:51:40 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:51:41 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 2424 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:41 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:41 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:41 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:42 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:42 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:42 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:42 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:42 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:42 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.017s)
+2026-12-24 10:51:42 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:42 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:42 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:42 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:42 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:51:42 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:51:42 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:51:43 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:51:43 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:43 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.781 seconds (process running for 3.211)
+2026-12-24 10:51:43 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:43 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:51:43 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:51:44 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 12412 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:44 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:44 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:44 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:45 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:45 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:45 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:45 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.015s)
+2026-12-24 10:51:45 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:45 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:45 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:45 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:45 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:51:45 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:51:46 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:51:46 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:51:46 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:46 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.692 seconds (process running for 3.131)
+2026-12-24 10:51:46 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:51:46 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 10:51:47 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:51:47 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:47 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:51:47 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:51:47 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 10548 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:47 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:48 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:48 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:48 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:49 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:49 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:49 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:49 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:49 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.015s)
+2026-12-24 10:51:49 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:49 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:49 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:49 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:49 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:51:49 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:51:49 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:51:49 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:51:49 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:50 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.743 seconds (process running for 3.209)
+2026-12-24 10:51:50 INFO  services.AccessControlService - Checking access for unknown
+2026-12-24 10:51:50 INFO  services.AuthenticationService - Authenticating user: unknown
+2026-12-24 10:51:50 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:51:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:51:51 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 22024 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:51 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:52 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:52 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:52 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:52 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.015s)
+2026-12-24 10:51:52 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:52 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:52 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:52 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:52 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:51:53 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:51:53 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:51:53 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:51:53 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:54 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.88 seconds (process running for 3.312)
+2026-12-24 10:51:54 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:51:54 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 10:51:54 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:51:54 INFO  services.AuthorizationService - Authorizing user alice for action delete on A.B
+2026-12-24 10:51:54 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:54 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:51:54 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:51:55 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 19800 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:55 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:55 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:55 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 32 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:56 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:56 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:56 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:56 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:56 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:56 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 10:51:56 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:56 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:56 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:56 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:56 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:51:56 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:51:56 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:51:57 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:51:57 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:57 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.86 seconds (process running for 3.334)
+2026-12-24 10:51:57 INFO  services.AccessControlService - Checking access for bob
+2026-12-24 10:51:57 INFO  services.AuthenticationService - Authenticating user: bob
+2026-12-24 10:51:57 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:51:57 INFO  services.AuthorizationService - Authorizing user bob for action read on A.B
+2026-12-24 10:51:57 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:51:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:51:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:51:58 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 21540 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:51:58 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:51:58 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:51:58 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:51:59 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:51:59 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:51:59 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:51:59 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:51:59 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:51:59 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 10:51:59 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:51:59 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:51:59 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:51:59 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:51:59 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:52:00 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:52:00 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:52:00 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:52:00 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:01 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.794 seconds (process running for 3.233)
+2026-12-24 10:52:01 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:52:01 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 10:52:01 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:52:01 INFO  services.AuthorizationService - Authorizing user alice for action read on A.UNKNOWN
+2026-12-24 10:52:01 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:01 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:52:01 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:52:02 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 11448 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:52:02 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:52:02 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:52:02 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:52:03 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:52:03 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:52:03 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:52:03 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:52:03 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:52:03 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.014s)
+2026-12-24 10:52:03 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:52:03 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:52:03 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:52:03 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:52:03 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:52:03 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:52:03 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:52:04 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:52:04 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:04 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.755 seconds (process running for 3.197)
+2026-12-24 10:52:04 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:52:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:52:05 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 396 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:52:05 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:52:05 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:52:05 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 25 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:52:06 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:52:06 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:52:06 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:52:06 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:52:06 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:52:06 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.017s)
+2026-12-24 10:52:06 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:52:06 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:52:06 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:52:06 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:52:06 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:52:06 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:52:06 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:52:07 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:52:07 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:07 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.724 seconds (process running for 3.152)
+2026-12-24 10:52:07 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:52:07 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 10:52:07 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:52:07 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B.C
+2026-12-24 10:52:08 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:08 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:52:08 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:52:08 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 10516 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:52:08 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:52:09 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:52:09 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:52:09 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:52:09 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:52:09 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:52:09 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:52:09 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:52:09 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 10:52:09 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:52:09 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:52:10 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:52:10 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:52:10 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:52:10 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:52:10 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:52:10 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:52:10 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:11 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.722 seconds (process running for 3.143)
+2026-12-24 10:52:11 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:11 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:52:11 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:52:12 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 18376 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:52:12 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:52:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:52:12 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:52:13 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:52:13 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:52:13 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:52:13 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:52:13 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:52:13 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 10:52:13 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:52:13 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:52:13 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:52:13 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:52:13 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:52:13 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:52:13 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:52:14 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:52:14 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:14 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.748 seconds (process running for 3.18)
+2026-12-24 10:52:14 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:14 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:52:14 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:52:15 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 2104 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:52:15 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:52:15 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:52:15 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 26 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:52:16 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:52:16 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:52:16 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:52:16 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:52:16 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:52:16 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.015s)
+2026-12-24 10:52:16 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:52:16 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:52:16 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:52:16 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:52:16 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:52:16 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:52:17 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:52:17 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:52:17 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:17 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.699 seconds (process running for 3.128)
+2026-12-24 10:52:17 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:52:17 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 10:52:18 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:52:18 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B.C
+2026-12-24 10:52:18 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:18 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:52:18 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 10:52:19 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 18052 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:52:19 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:52:19 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 10:52:19 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 3 JPA repository interfaces.
+2026-12-24 10:52:20 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 10:52:20 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 10:52:20 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 10:52:20 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 10:52:20 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 10:52:20 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 10:52:20 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 10:52:20 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 10:52:20 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 10:52:20 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 10:52:20 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 10:52:20 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 10:52:20 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 10:52:20 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 10:52:21 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:21 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.717 seconds (process running for 3.15)
+2026-12-24 10:52:21 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:52:21 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 10:52:21 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 10:52:21 INFO  services.AuthorizationService - Authorizing user alice for action read on A..B
+2026-12-24 10:52:21 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 10:52:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 10:52:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:28:47 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 9316 (C:\Users\user\Desktop\Wump-Explorer\target\wump-explorer-1.0.0.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:28:47 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:28:47 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:28:47 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:28:48 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:28:48 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:28:48 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:28:48 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:28:48 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:28:48 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.018s)
+2026-12-24 11:28:48 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:28:48 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:28:48 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:28:48 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:28:48 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:28:48 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:28:48 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:28:49 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:28:49 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:28:49 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.835 seconds (process running for 3.279)
+2026-12-24 11:28:49 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:28:49 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:28:50 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:28:50 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B.C
+2026-12-24 11:28:50 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:28:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:28:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:29:13 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action read on A
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.AccessControlService - Checking access for unknown
+2026-12-24 11:29:13 INFO  services.AuthenticationService - Authenticating user: unknown
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.AuthenticationService - Authenticating user: ghost
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action read on A..B
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B.C
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action read on aaaaaaaaaaaaaaaaaaaaa
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action execute on A
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user bob for action read on A.B
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action read on A.UNKNOWN
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B.C
+2026-12-24 11:29:13 INFO  services.AuthorizationService - Authorizing user alice for action delete on A
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:13 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:20 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 388 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:20 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:20 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:20 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:21 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:21 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:21 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:21 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:21 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.020s)
+2026-12-24 11:29:21 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:21 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:21 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:21 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:21 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:21 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:21 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:22 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:22 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:22 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.831 seconds (process running for 3.278)
+2026-12-24 11:29:22 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:29:22 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:23 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:23 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B
+2026-12-24 11:29:23 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:23 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:23 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:24 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 8740 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:24 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:24 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:24 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:24 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:25 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:25 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:25 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:25 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:25 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.019s)
+2026-12-24 11:29:25 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:25 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:25 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:25 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:25 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:25 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:25 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:25 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:26 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:26 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.744 seconds (process running for 3.168)
+2026-12-24 11:29:26 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:26 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:26 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:27 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 22440 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:27 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:27 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:27 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:28 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:28 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:28 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:28 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:28 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:28 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.018s)
+2026-12-24 11:29:28 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:28 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:28 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:28 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:28 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:28 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:28 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:29 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:29 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:29 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.728 seconds (process running for 3.155)
+2026-12-24 11:29:29 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:29 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:29 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:30 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 14584 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:30 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:30 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:30 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:31 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:31 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:31 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:31 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:31 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.014s)
+2026-12-24 11:29:31 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:31 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:31 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:31 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:31 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:32 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:32 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:32 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:32 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:33 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.701 seconds (process running for 3.128)
+2026-12-24 11:29:33 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:29:33 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:33 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:33 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:33 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:33 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:34 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 16688 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:34 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:34 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:34 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:35 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:35 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:35 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:35 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:35 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:35 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.014s)
+2026-12-24 11:29:35 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:35 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:35 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:35 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:35 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:35 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:35 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:36 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:36 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:36 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.77 seconds (process running for 3.196)
+2026-12-24 11:29:36 INFO  services.AccessControlService - Checking access for unknown
+2026-12-24 11:29:36 INFO  services.AuthenticationService - Authenticating user: unknown
+2026-12-24 11:29:36 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:36 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:37 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 7028 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:37 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:37 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:37 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:38 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:38 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:38 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:38 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:38 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:38 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.014s)
+2026-12-24 11:29:38 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:38 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:38 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:38 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:38 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:39 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:39 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:39 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:39 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:39 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.717 seconds (process running for 3.148)
+2026-12-24 11:29:39 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:29:39 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:40 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:40 INFO  services.AuthorizationService - Authorizing user alice for action delete on A.B
+2026-12-24 11:29:40 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:40 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:40 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:40 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 22236 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:40 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:41 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:41 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:41 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:42 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:42 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:42 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:42 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:42 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.014s)
+2026-12-24 11:29:42 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:42 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:42 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:42 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:42 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:42 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:42 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:42 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:42 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:43 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.712 seconds (process running for 3.147)
+2026-12-24 11:29:43 INFO  services.AccessControlService - Checking access for bob
+2026-12-24 11:29:43 INFO  services.AuthenticationService - Authenticating user: bob
+2026-12-24 11:29:43 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:43 INFO  services.AuthorizationService - Authorizing user bob for action read on A.B
+2026-12-24 11:29:43 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:43 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:43 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:44 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 13940 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:44 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:44 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:44 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:45 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:45 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:45 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:45 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:45 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.014s)
+2026-12-24 11:29:45 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:45 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:45 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:45 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:45 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:45 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:45 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:46 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:46 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:46 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.717 seconds (process running for 3.14)
+2026-12-24 11:29:46 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:29:46 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:46 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:46 INFO  services.AuthorizationService - Authorizing user alice for action read on A.UNKNOWN
+2026-12-24 11:29:46 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:46 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:46 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:47 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 12132 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:47 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:47 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:47 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:48 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:48 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:48 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:48 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:48 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:48 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.017s)
+2026-12-24 11:29:48 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:48 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:48 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:48 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:48 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:49 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:49 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:49 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:49 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:50 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.747 seconds (process running for 3.178)
+2026-12-24 11:29:50 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:50 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:50 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 2628 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:50 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:51 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:51 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:52 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:52 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:52 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:52 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:52 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.022s)
+2026-12-24 11:29:52 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:52 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:52 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:52 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:52 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:52 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:52 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:53 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:53 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:53 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.959 seconds (process running for 3.401)
+2026-12-24 11:29:53 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:29:53 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:29:53 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:29:53 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B.C
+2026-12-24 11:29:53 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:53 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:54 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 8888 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:54 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:54 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:54 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:55 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:55 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:55 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:55 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:55 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:55 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 11:29:55 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:55 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:55 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:55 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:56 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:56 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:56 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:29:56 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:29:56 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:57 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.929 seconds (process running for 3.37)
+2026-12-24 11:29:57 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:29:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:29:57 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:29:58 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 16252 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:29:58 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:29:58 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:29:58 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:29:59 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:29:59 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:29:59 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:29:59 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:29:59 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:29:59 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.013s)
+2026-12-24 11:29:59 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:29:59 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:29:59 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:29:59 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:29:59 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:29:59 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:29:59 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:30:00 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:30:00 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:30:00 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.734 seconds (process running for 3.159)
+2026-12-24 11:30:00 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:30:00 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:30:00 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:30:01 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 11344 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:30:01 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:30:01 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:30:01 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 26 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:30:02 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:30:02 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:30:02 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:30:02 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:30:02 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:30:02 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.016s)
+2026-12-24 11:30:02 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:30:02 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:30:02 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:30:02 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:30:02 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:30:02 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:30:02 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:30:03 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:30:03 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:30:03 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.719 seconds (process running for 3.159)
+2026-12-24 11:30:03 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:30:03 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:30:03 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:30:03 INFO  services.AuthorizationService - Authorizing user alice for action read on A.B.C
+2026-12-24 11:30:04 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:30:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:30:04 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-12-24 11:30:04 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 5864 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 11:30:04 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 11:30:05 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24 11:30:05 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 3 JPA repository interfaces.
+2026-12-24 11:30:05 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-24 11:30:05 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./output/wump user=SA
+2026-12-24 11:30:05 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-24 11:30:05 INFO  org.flywaydb.core.FlywayExecutor - Database: jdbc:h2:file:./output/wump (H2 2.3)
+2026-12-24 11:30:05 WARN  o.f.c.i.database.base.Database - Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2026-12-24 11:30:05 INFO  o.f.core.internal.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.019s)
+2026-12-24 11:30:05 INFO  o.f.core.internal.command.DbMigrate - Current version of schema "PUBLIC": 3
+2026-12-24 11:30:05 INFO  o.f.core.internal.command.DbMigrate - Schema "PUBLIC" is up to date. No migration necessary.
+2026-12-24 11:30:06 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24 11:30:06 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-24 11:30:06 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-12-24 11:30:06 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24 11:30:06 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24 11:30:06 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24 11:30:06 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:30:07 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 2.707 seconds (process running for 3.15)
+2026-12-24 11:30:07 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 11:30:07 INFO  services.AuthenticationService - Authenticating user: alice
+2026-12-24 11:30:07 INFO  services.SecurityService - Hashing password with salt
+2026-12-24 11:30:07 INFO  services.AuthorizationService - Authorizing user alice for action read on A..B
+2026-12-24 11:30:07 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24 11:30:07 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-24 11:30:07 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

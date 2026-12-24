@@ -5,6 +5,7 @@ import jakarta.persistence.Entity
 import jakarta.persistence.GeneratedValue
 import jakarta.persistence.GenerationType
 import jakarta.persistence.Id
+import jakarta.persistence.OneToMany
 import jakarta.persistence.Table
 
 @Entity
@@ -18,7 +19,10 @@ class Resource(
     var path: String,
 
     @Column(name = "max_volume", nullable = false)
-    var maxVolume: Int
+    var maxVolume: Int,
+
+    @OneToMany(mappedBy = "resource")
+    var permissions: MutableList<Permission> = mutableListOf()
 ) {
     constructor() : this(null, "", 0)
 }
