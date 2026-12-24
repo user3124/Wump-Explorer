@@ -16,5 +16,7 @@ class FakeResourceRepository(private val resources: List<Resource>) : ResourceRe
 
 class FakePermissionRepository(private val permissions: List<Permission>) : PermissionRepository {
     override fun find(login: String, resource: String, action: Action): Permission? =
-        permissions.find { it.login == login && it.resource == resource && it.action == action }
+        permissions.find {
+            it.user.login == login && it.resource.path == resource && it.action == action
+        }
 }

@@ -34,7 +34,7 @@ class SecurityServiceTest {
 
 class AuthenticationServiceTest {
     private val security = SecurityService()
-    private val validUser = User("alice", security.hashPassword("qwerty", "salt1"), "salt1")
+    private val validUser = User(id = null, login = "alice", hash = security.hashPassword("qwerty", "salt1"), salt = "salt1")
     private val authService = AuthenticationService(FakeUserRepository(listOf(validUser)), security)
 
     @Test
@@ -56,15 +56,17 @@ class AuthenticationServiceTest {
 class AuthorizationServiceTest {
     private val resources = FakeResourceRepository(
         listOf(
-            Resource("A", 100),
-            Resource("A.B", 50),
-            Resource("A.B.C", 10)
+            Resource(id = null, path = "A", maxVolume = 100),
+            Resource(id = null, path = "A.B", maxVolume = 50),
+            Resource(id = null, path = "A.B.C", maxVolume = 10)
         )
     )
+    private val alice = User(id = null, login = "alice", hash = "", salt = "")
+    private val bob = User(id = null, login = "bob", hash = "", salt = "")
     private val permissions = FakePermissionRepository(
         listOf(
-            Permission("alice", "A", Action.READ),
-            Permission("bob", "A.B", Action.WRITE)
+            Permission(id = null, user = alice, resource = Resource(id = null, path = "A", maxVolume = 100), action = Action.READ),
+            Permission(id = null, user = bob, resource = Resource(id = null, path = "A.B", maxVolume = 50), action = Action.WRITE)
         )
     )
     private val rules = listOf(
@@ -118,11 +120,13 @@ class AuthorizationServiceTest {
 
 class AccessControlServiceTest {
     private val security = SecurityService()
-    private val userRepo = FakeUserRepository(
-        listOf(User("alice", security.hashPassword("qwerty", "salt1"), "salt1"))
+    private val alice = User(id = null, login = "alice", hash = security.hashPassword("qwerty", "salt1"), salt = "salt1")
+    private val userRepo = FakeUserRepository(listOf(alice))
+    private val resourceA = Resource(id = null, path = "A", maxVolume = 100)
+    private val resourceRepo = FakeResourceRepository(listOf(resourceA))
+    private val permissionRepo = FakePermissionRepository(
+        listOf(Permission(id = null, user = alice, resource = resourceA, action = Action.READ))
     )
-    private val resourceRepo = FakeResourceRepository(listOf(Resource("A", 100)))
-    private val permissionRepo = FakePermissionRepository(listOf(Permission("alice", "A", Action.READ)))
 
     private val service = AccessControlService(
         AuthenticationService(userRepo, security),
@@ -144,7 +148,7 @@ class AccessControlServiceTest {
 
 class ResourceLimitRuleTest {
     private val rule = ResourceLimitRule(Action.READ)
-    private val resource = Resource("A", 10)
+    private val resource = Resource(id = null, path = "A", maxVolume = 10)
 
     @Test
     fun shouldAllowVolumeEqualToMaxLimit() {

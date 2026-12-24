@@ -141,3 +141,8 @@
 2026-12-24 09:48:28 INFO  services.AuthenticationService - Authenticating user: alice
 2026-12-24 09:48:29 INFO  services.SecurityService - Hashing password with salt
 2026-12-24 09:48:29 INFO  services.AuthorizationService - Authorizing user alice for action read on A..B
+2026-12-24 10:32:33 INFO  com.wump.WumpApplicationKt - Starting WumpApplicationKt v1.0.0 using Java 24.0.1 with PID 3372 (C:\Users\user\Desktop\Wump-Explorer\output\app.jar started by user in C:\Users\user\Desktop\Wump-Explorer)
+2026-12-24 10:32:33 INFO  com.wump.WumpApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-12-24 10:32:34 INFO  com.wump.WumpApplicationKt - Started WumpApplicationKt in 0.605 seconds (process running for 0.978)
+2026-12-24 10:32:34 INFO  services.AccessControlService - Checking access for alice
+2026-12-24 10:32:34 INFO  services.AuthenticationService - Authenticating user: alice
