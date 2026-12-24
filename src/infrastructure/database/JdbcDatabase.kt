@@ -10,7 +10,7 @@ import services.interfaces.UserRepository
 import java.sql.Connection
 import java.sql.DriverManager
 
-class JdbcDatabase(private val url: String = "jdbc:h2:file:../output/wump") :
+class JdbcDatabase(private val url: String = "jdbc:h2:file:./output/wump") :
     UserRepository, ResourceRepository, PermissionRepository {
 
     private fun connect(): Connection = DriverManager.getConnection(url, "sa", "")
