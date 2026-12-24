@@ -19,4 +19,6 @@ class Resource(
 
     @Column(name = "max_volume", nullable = false)
     var maxVolume: Int
-)
+) {
+    constructor() : this(null, "", 0)
+}

@@ -22,4 +22,6 @@ class User(
 
     @Column(nullable = false, length = 64)
     var salt: String
-)
+) {
+    constructor() : this(null, "", "", "")
+}

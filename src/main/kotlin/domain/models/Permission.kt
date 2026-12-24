@@ -29,4 +29,6 @@ class Permission(
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 10)
     var action: Action
-)
+) {
+    constructor() : this(null, User(), Resource(), Action.READ)
+}
