@@ -8,12 +8,13 @@ fi
 
 mkdir -p ../output/test-classes
 
-LIBS="../lib/kotlinx-cli-jvm-0.3.6.jar${CP_SEP}../lib/junit-platform-console-standalone-1.12.2.jar${CP_SEP}../lib/kotlin-stdlib.jar"
+H2_JAR=$(ls ../lib/h2-*.jar | head -n 1)
+LIBS="../lib/kotlinx-cli-jvm-0.3.6.jar${CP_SEP}../lib/junit-platform-console-standalone-1.12.2.jar${CP_SEP}../lib/kotlin-stdlib.jar${CP_SEP}$H2_JAR"
 
 kotlinc ../src ../tests -cp "$LIBS" -include-runtime -d ../output/test-classes
 
 java -jar ../lib/junit-platform-console-standalone-1.12.2.jar \
     execute \
-    --class-path "../output/test-classes${CP_SEP}../lib/kotlinx-cli-jvm-0.3.6.jar${CP_SEP}../lib/kotlin-stdlib.jar" \
+    --class-path "../output/test-classes${CP_SEP}../lib/kotlinx-cli-jvm-0.3.6.jar${CP_SEP}../lib/kotlin-stdlib.jar${CP_SEP}$H2_JAR" \
     --scan-class-path \
     --details=summary
